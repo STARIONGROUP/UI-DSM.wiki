@@ -6,7 +6,8 @@ The UI-DSM web application is used to review an ECSS-E-TM-10-25 model.
 
 The web application will be distributed using docker containers and docker-compose.
 
-> More Information coming soon
+`docker compose -f docker-compose.yml up -d`
+
 
 ## Build Status
 
