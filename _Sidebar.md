@@ -4,5 +4,6 @@
 4. [[Considerations]]
 5. [[Testing and Debugging]]
 6. [[Build and Release]]
+     1. [[Search Service Deployment|SearchService-Deployment]]
 7. [[Getting Started]]
 8. [[Contributing and Licensing]]
