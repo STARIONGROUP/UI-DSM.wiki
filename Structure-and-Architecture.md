@@ -31,6 +31,9 @@ For any access to the REST API, a service is created. All services will provides
 ## Views
 Each view extends the _GenericBaseView_ component and the associated ViewModel extends the _BaseViewViewModel_ class. The view should have the same name as the Enumeration value (for example: View.DocumentBased as a component DocumentBased with DocumentBasedViewModel as ViewModel)
 
+## Context Panel
+When something is selected inside a View, information related to the item are provided. Based on the type of the selected item, a matching  is done inside the _SelectedItemCardViewModel_ between the item and the component to display. 
+
 # Server Side
 ## Carter
 All routes are defined with [Carter](https://github.com/CarterCommunity/Carter).
