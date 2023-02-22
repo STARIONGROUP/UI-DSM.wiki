@@ -1,11 +1,8 @@
-## UI-DSM
-1. [[Home]]
-1. [[Documentation]] Overview
-
-## Soultion Structure
-1. [[Solution Structure|Solution-Structure]]
-
-## Developer Environment
-1. [[Developers Experience|Developers-Experience]]
-1. [[Build and Release|Build-And-Release]]
-1. [[Search Service Deployment | SearchService]]
+1. [[Purpose|Home]]
+2. [[Structure and Architecture]]
+3. [[Related Software]]
+4. [[Considerations]]
+5. [[Testing and Debugging]]
+6. [[Build and Release]]
+7. [[Getting Started]]
+8. [[Contributing and Licensing]]
