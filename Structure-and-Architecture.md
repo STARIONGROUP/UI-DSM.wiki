@@ -28,6 +28,9 @@ View model are _ReactiveObject_. For any properties of a View model that the vie
 ## Services 
 For any access to the REST API, a service is created. All services will provides some functions to be able to get/set data to/from the server. 
 
+## Views
+Each view extends the _GenericBaseView_ component and the associated ViewModel extends the _BaseViewViewModel_ class. The view should have the same name as the Enumeration value (for example: View.DocumentBased as a component DocumentBased with DocumentBasedViewModel as ViewModel)
+
 # Server Side
 ## Carter
 All routes are defined with [Carter](https://github.com/CarterCommunity/Carter).
