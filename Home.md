@@ -1,6 +1,6 @@
 # UI-DSM
 
-The UI-DSM web application is used to review an ECSS-E-TM-10-25 model.
+The UI-DSM web application is used to review an ECSS-E-TM-10-25 model. The web application is designed to review ECSS-E-TM-10-25 models designed in COMET. The App enables the reviewer to view the model and to search and filter it to find specific information in the model. The reviewer is guided though the review objectives and tasks that each have associated starting views of the model. Finally the UI-DSM web app enables commenting and has some review management functions. 
 
 ## Installation
 
